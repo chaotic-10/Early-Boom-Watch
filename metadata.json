@@ -1,0 +1,6 @@
+{
+  "name": "Early Boom Watch",
+  "description": "NSE small-cap early-stage price, volume, and fundamental research watchlist with forward return tracking against Nifty 50 and historical study mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
